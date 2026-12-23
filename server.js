@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.json());
 
 // ⚙️ CONFIGURAÇÕES
-const CREDENTIALS_BASE64 = "YmM3OWM1Y2ItNjY0Ny00M2JhLWI2OWEtZjY2YmUxYmYxZTQ5OllENGE0NzMvUmtXNmh5N2tkQkVsSHg2R0o4dnVSakEwTHBmaC8vSnY2blE9";
+const CREDENTIALS_BASE64 = process.env.CIELO_CREDENTIALS_BASE64;
 const CIELO_HOST = "cieloecommerce.cielo.com.br";
 
 // 🔧 FUNÇÃO AUXILIAR - Fazer requisição HTTPS
